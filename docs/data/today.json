@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-30",
-  "topic": "corrosion and material selection",
+  "date": "2026-12-01",
+  "topic": "boiler efficiency and performance",
   "new_words": 0,
   "listening": {
     "title": "-",
@@ -24,16 +24,12 @@
     "topics": 0
   },
   "summary": {
-    "streak": 58,
-    "total_sessions": 58,
+    "streak": 59,
+    "total_sessions": 59,
     "average_score": 100.0,
-    "last_session": "2026-11-30T14:09:36.877136"
+    "last_session": "2026-12-01T21:45:30.208277"
   },
   "weekly": [
-    {
-      "date": "2026-11-24",
-      "score": 100
-    },
     {
       "date": "2026-11-25",
       "score": 100
@@ -56,6 +52,10 @@
     },
     {
       "date": "2026-11-30",
+      "score": 100
+    },
+    {
+      "date": "2026-12-01",
       "score": 100
     }
   ]
