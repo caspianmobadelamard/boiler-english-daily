@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-05",
-  "topic": "welding procedures (WPS/PQR)",
+  "date": "2026-12-06",
+  "topic": "non-destructive testing (NDT)",
   "new_words": 0,
   "listening": {
     "title": "-",
@@ -24,16 +24,12 @@
     "topics": 0
   },
   "summary": {
-    "streak": 3,
-    "total_sessions": 62,
+    "streak": 4,
+    "total_sessions": 63,
     "average_score": 100.0,
-    "last_session": "2026-12-05T12:23:18.583605"
+    "last_session": "2026-12-06T12:20:21.160044"
   },
   "weekly": [
-    {
-      "date": "2026-11-29",
-      "score": 100
-    },
     {
       "date": "2026-11-30",
       "score": 100
@@ -56,6 +52,10 @@
     },
     {
       "date": "2026-12-05",
+      "score": 100
+    },
+    {
+      "date": "2026-12-06",
       "score": 100
     }
   ]
