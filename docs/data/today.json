@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-06",
-  "topic": "non-destructive testing (NDT)",
+  "date": "2026-12-07",
+  "topic": "ASME code compliance",
   "new_words": 0,
   "listening": {
     "title": "-",
@@ -24,16 +24,12 @@
     "topics": 0
   },
   "summary": {
-    "streak": 4,
-    "total_sessions": 63,
+    "streak": 5,
+    "total_sessions": 64,
     "average_score": 100.0,
-    "last_session": "2026-12-06T12:20:21.160044"
+    "last_session": "2026-12-07T13:57:55.462470"
   },
   "weekly": [
-    {
-      "date": "2026-11-30",
-      "score": 100
-    },
     {
       "date": "2026-12-01",
       "score": 100
@@ -56,6 +52,10 @@
     },
     {
       "date": "2026-12-06",
+      "score": 100
+    },
+    {
+      "date": "2026-12-07",
       "score": 100
     }
   ]
