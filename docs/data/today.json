@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-07",
-  "topic": "ASME code compliance",
+  "date": "2026-12-08",
+  "topic": "hydrostatic testing",
   "new_words": 0,
   "listening": {
     "title": "-",
@@ -24,16 +24,12 @@
     "topics": 0
   },
   "summary": {
-    "streak": 5,
-    "total_sessions": 64,
+    "streak": 6,
+    "total_sessions": 65,
     "average_score": 100.0,
-    "last_session": "2026-12-07T13:57:55.462470"
+    "last_session": "2026-12-08T14:45:01.471207"
   },
   "weekly": [
-    {
-      "date": "2026-12-01",
-      "score": 100
-    },
     {
       "date": "2026-12-02",
       "score": 0
@@ -56,6 +52,10 @@
     },
     {
       "date": "2026-12-07",
+      "score": 100
+    },
+    {
+      "date": "2026-12-08",
       "score": 100
     }
   ]

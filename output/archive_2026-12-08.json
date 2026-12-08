@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-08",
+  "topic": "hydrostatic testing",
+  "new_words": 0,
+  "listening": {
+    "title": "-",
+    "text": "",
+    "questions": [],
+    "audio_file": null
+  },
+  "scenario": {
+    "title": "-",
+    "context_persian": "",
+    "opening_line": "",
+    "key_phrases": [],
+    "vocabulary": []
+  },
+  "due_words": [],
+  "stats": {
+    "total": 0,
+    "mastered": 0,
+    "learning": 0,
+    "new": 0,
+    "topics": 0
+  },
+  "summary": {
+    "streak": 6,
+    "total_sessions": 65,
+    "average_score": 100.0,
+    "last_session": "2026-12-08T14:45:01.471207"
+  },
+  "weekly": [
+    {
+      "date": "2026-12-02",
+      "score": 0
+    },
+    {
+      "date": "2026-12-03",
+      "score": 100
+    },
+    {
+      "date": "2026-12-04",
+      "score": 100
+    },
+    {
+      "date": "2026-12-05",
+      "score": 100
+    },
+    {
+      "date": "2026-12-06",
+      "score": 100
+    },
+    {
+      "date": "2026-12-07",
+      "score": 100
+    },
+    {
+      "date": "2026-12-08",
+      "score": 100
+    }
+  ]
+}

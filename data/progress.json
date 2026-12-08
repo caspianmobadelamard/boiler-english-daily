@@ -1,7 +1,7 @@
 {
-  "streak": 5,
-  "last_session": "2026-12-07T13:57:55.462470",
-  "total_sessions": 64,
+  "streak": 6,
+  "last_session": "2026-12-08T14:45:01.471207",
+  "total_sessions": 65,
   "sessions": [
     {
       "date": "2026-10-04",
@@ -706,6 +706,17 @@
         "due_reviews": 0
       },
       "timestamp": "2026-12-07T13:57:55.462477"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "daily",
+      "score": 100,
+      "details": {
+        "topic": "hydrostatic testing",
+        "new_words": 0,
+        "due_reviews": 0
+      },
+      "timestamp": "2026-12-08T14:45:01.471214"
     }
   ],
   "daily_scores": {
@@ -772,6 +783,7 @@
     "2026-12-04": 100,
     "2026-12-05": 100,
     "2026-12-06": 100,
-    "2026-12-07": 100
+    "2026-12-07": 100,
+    "2026-12-08": 100
   }
 }
