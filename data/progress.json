@@ -1,7 +1,7 @@
 {
-  "streak": 6,
-  "last_session": "2026-12-08T14:45:01.471207",
-  "total_sessions": 65,
+  "streak": 7,
+  "last_session": "2026-12-09T17:09:10.043189",
+  "total_sessions": 66,
   "sessions": [
     {
       "date": "2026-10-04",
@@ -717,6 +717,17 @@
         "due_reviews": 0
       },
       "timestamp": "2026-12-08T14:45:01.471214"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "daily",
+      "score": 100,
+      "details": {
+        "topic": "boiler safety valves",
+        "new_words": 0,
+        "due_reviews": 0
+      },
+      "timestamp": "2026-12-09T17:09:10.043194"
     }
   ],
   "daily_scores": {
@@ -784,6 +795,7 @@
     "2026-12-05": 100,
     "2026-12-06": 100,
     "2026-12-07": 100,
-    "2026-12-08": 100
+    "2026-12-08": 100,
+    "2026-12-09": 100
   }
 }
