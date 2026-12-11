@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "topic": "materials (SA-516, SA-106)",
+  "date": "2026-12-11",
+  "topic": "burner and combustion systems",
   "new_words": 0,
   "listening": {
     "title": "-",
@@ -24,16 +24,12 @@
     "topics": 0
   },
   "summary": {
-    "streak": 8,
-    "total_sessions": 67,
+    "streak": 9,
+    "total_sessions": 68,
     "average_score": 100.0,
-    "last_session": "2026-12-10T18:42:21.358812"
+    "last_session": "2026-12-11T19:56:32.825440"
   },
   "weekly": [
-    {
-      "date": "2026-12-04",
-      "score": 100
-    },
     {
       "date": "2026-12-05",
       "score": 100
@@ -56,6 +52,10 @@
     },
     {
       "date": "2026-12-10",
+      "score": 100
+    },
+    {
+      "date": "2026-12-11",
       "score": 100
     }
   ]
