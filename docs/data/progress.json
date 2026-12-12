@@ -1,7 +1,7 @@
 {
-  "streak": 9,
-  "last_session": "2026-12-11T19:56:32.825440",
-  "total_sessions": 68,
+  "streak": 10,
+  "last_session": "2026-12-12T18:42:38.415441",
+  "total_sessions": 69,
   "sessions": [
     {
       "date": "2026-10-04",
@@ -750,6 +750,17 @@
         "due_reviews": 0
       },
       "timestamp": "2026-12-11T19:56:32.825446"
+    },
+    {
+      "date": "2026-12-12",
+      "type": "daily",
+      "score": 100,
+      "details": {
+        "topic": "feedwater and blowdown",
+        "new_words": 0,
+        "due_reviews": 0
+      },
+      "timestamp": "2026-12-12T18:42:38.415447"
     }
   ],
   "daily_scores": {
@@ -820,6 +831,7 @@
     "2026-12-08": 100,
     "2026-12-09": 100,
     "2026-12-10": 100,
-    "2026-12-11": 100
+    "2026-12-11": 100,
+    "2026-12-12": 100
   }
 }

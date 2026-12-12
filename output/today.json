@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11",
-  "topic": "burner and combustion systems",
+  "date": "2026-12-12",
+  "topic": "feedwater and blowdown",
   "new_words": 0,
   "listening": {
     "title": "-",
@@ -24,16 +24,12 @@
     "topics": 0
   },
   "summary": {
-    "streak": 9,
-    "total_sessions": 68,
+    "streak": 10,
+    "total_sessions": 69,
     "average_score": 100.0,
-    "last_session": "2026-12-11T19:56:32.825440"
+    "last_session": "2026-12-12T18:42:38.415441"
   },
   "weekly": [
-    {
-      "date": "2026-12-05",
-      "score": 100
-    },
     {
       "date": "2026-12-06",
       "score": 100
@@ -56,6 +52,10 @@
     },
     {
       "date": "2026-12-11",
+      "score": 100
+    },
+    {
+      "date": "2026-12-12",
       "score": 100
     }
   ]
