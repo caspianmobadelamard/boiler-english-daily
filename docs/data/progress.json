@@ -1,7 +1,7 @@
 {
-  "streak": 11,
-  "last_session": "2026-12-13T18:10:49.426995",
-  "total_sessions": 70,
+  "streak": 12,
+  "last_session": "2026-12-14T19:50:35.227015",
+  "total_sessions": 71,
   "sessions": [
     {
       "date": "2026-10-04",
@@ -772,6 +772,17 @@
         "due_reviews": 0
       },
       "timestamp": "2026-12-13T18:10:49.427024"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "daily",
+      "score": 100,
+      "details": {
+        "topic": "heat exchanger design",
+        "new_words": 0,
+        "due_reviews": 0
+      },
+      "timestamp": "2026-12-14T19:50:35.227021"
     }
   ],
   "daily_scores": {
@@ -844,6 +855,7 @@
     "2026-12-10": 100,
     "2026-12-11": 100,
     "2026-12-12": 100,
-    "2026-12-13": 100
+    "2026-12-13": 100,
+    "2026-12-14": 100
   }
 }

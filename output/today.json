@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-13",
-  "topic": "inspection and quality control",
+  "date": "2026-12-14",
+  "topic": "heat exchanger design",
   "new_words": 0,
   "listening": {
     "title": "-",
@@ -24,16 +24,12 @@
     "topics": 0
   },
   "summary": {
-    "streak": 11,
-    "total_sessions": 70,
+    "streak": 12,
+    "total_sessions": 71,
     "average_score": 100.0,
-    "last_session": "2026-12-13T18:10:49.426995"
+    "last_session": "2026-12-14T19:50:35.227015"
   },
   "weekly": [
-    {
-      "date": "2026-12-07",
-      "score": 100
-    },
     {
       "date": "2026-12-08",
       "score": 100
@@ -56,6 +52,10 @@
     },
     {
       "date": "2026-12-13",
+      "score": 100
+    },
+    {
+      "date": "2026-12-14",
       "score": 100
     }
   ]
