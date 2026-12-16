@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-16",
+  "topic": "corrosion and material selection",
+  "new_words": 0,
+  "listening": {
+    "title": "-",
+    "text": "",
+    "questions": [],
+    "audio_file": null
+  },
+  "scenario": {
+    "title": "-",
+    "context_persian": "",
+    "opening_line": "",
+    "key_phrases": [],
+    "vocabulary": []
+  },
+  "due_words": [],
+  "stats": {
+    "total": 0,
+    "mastered": 0,
+    "learning": 0,
+    "new": 0,
+    "topics": 0
+  },
+  "summary": {
+    "streak": 14,
+    "total_sessions": 73,
+    "average_score": 100.0,
+    "last_session": "2026-12-16T14:42:53.831066"
+  },
+  "weekly": [
+    {
+      "date": "2026-12-10",
+      "score": 100
+    },
+    {
+      "date": "2026-12-11",
+      "score": 100
+    },
+    {
+      "date": "2026-12-12",
+      "score": 100
+    },
+    {
+      "date": "2026-12-13",
+      "score": 100
+    },
+    {
+      "date": "2026-12-14",
+      "score": 100
+    },
+    {
+      "date": "2026-12-15",
+      "score": 100
+    },
+    {
+      "date": "2026-12-16",
+      "score": 100
+    }
+  ]
+}

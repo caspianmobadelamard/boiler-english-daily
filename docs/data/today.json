@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "topic": "pipe fittings and flanges",
+  "date": "2026-12-16",
+  "topic": "corrosion and material selection",
   "new_words": 0,
   "listening": {
     "title": "-",
@@ -24,16 +24,12 @@
     "topics": 0
   },
   "summary": {
-    "streak": 13,
-    "total_sessions": 72,
+    "streak": 14,
+    "total_sessions": 73,
     "average_score": 100.0,
-    "last_session": "2026-12-15T23:36:01.139518"
+    "last_session": "2026-12-16T14:42:53.831066"
   },
   "weekly": [
-    {
-      "date": "2026-12-09",
-      "score": 100
-    },
     {
       "date": "2026-12-10",
       "score": 100
@@ -56,6 +52,10 @@
     },
     {
       "date": "2026-12-15",
+      "score": 100
+    },
+    {
+      "date": "2026-12-16",
       "score": 100
     }
   ]
