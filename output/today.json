@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "topic": "hot water boiler operation",
+  "date": "2026-12-20",
+  "topic": "pressure vessel fabrication",
   "new_words": 0,
   "listening": {
     "title": "-",
@@ -24,16 +24,12 @@
     "topics": 0
   },
   "summary": {
-    "streak": 17,
-    "total_sessions": 76,
+    "streak": 18,
+    "total_sessions": 77,
     "average_score": 100.0,
-    "last_session": "2026-12-19T09:30:33.830823"
+    "last_session": "2026-12-20T09:38:39.314468"
   },
   "weekly": [
-    {
-      "date": "2026-12-13",
-      "score": 100
-    },
     {
       "date": "2026-12-14",
       "score": 100
@@ -56,6 +52,10 @@
     },
     {
       "date": "2026-12-19",
+      "score": 100
+    },
+    {
+      "date": "2026-12-20",
       "score": 100
     }
   ]
