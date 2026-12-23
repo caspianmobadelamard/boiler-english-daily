@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-23",
+  "topic": "ASME code compliance",
+  "new_words": 0,
+  "listening": {
+    "title": "-",
+    "text": "",
+    "questions": [],
+    "audio_file": null
+  },
+  "scenario": {
+    "title": "-",
+    "context_persian": "",
+    "opening_line": "",
+    "key_phrases": [],
+    "vocabulary": []
+  },
+  "due_words": [],
+  "stats": {
+    "total": 0,
+    "mastered": 0,
+    "learning": 0,
+    "new": 0,
+    "topics": 0
+  },
+  "summary": {
+    "streak": 21,
+    "total_sessions": 80,
+    "average_score": 100.0,
+    "last_session": "2026-12-23T10:38:16.950777"
+  },
+  "weekly": [
+    {
+      "date": "2026-12-17",
+      "score": 100
+    },
+    {
+      "date": "2026-12-18",
+      "score": 100
+    },
+    {
+      "date": "2026-12-19",
+      "score": 100
+    },
+    {
+      "date": "2026-12-20",
+      "score": 100
+    },
+    {
+      "date": "2026-12-21",
+      "score": 100
+    },
+    {
+      "date": "2026-12-22",
+      "score": 100
+    },
+    {
+      "date": "2026-12-23",
+      "score": 100
+    }
+  ]
+}
