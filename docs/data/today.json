@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "topic": "hydrostatic testing",
+  "date": "2026-12-25",
+  "topic": "boiler safety valves",
   "new_words": 0,
   "listening": {
     "title": "-",
@@ -24,16 +24,12 @@
     "topics": 0
   },
   "summary": {
-    "streak": 22,
-    "total_sessions": 81,
+    "streak": 23,
+    "total_sessions": 82,
     "average_score": 100.0,
-    "last_session": "2026-12-24T10:46:57.140789"
+    "last_session": "2026-12-25T10:55:50.958606"
   },
   "weekly": [
-    {
-      "date": "2026-12-18",
-      "score": 100
-    },
     {
       "date": "2026-12-19",
       "score": 100
@@ -56,6 +52,10 @@
     },
     {
       "date": "2026-12-24",
+      "score": 100
+    },
+    {
+      "date": "2026-12-25",
       "score": 100
     }
   ]
