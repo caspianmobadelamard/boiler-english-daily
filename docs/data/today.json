@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-28",
-  "topic": "feedwater and blowdown",
+  "date": "2026-12-29",
+  "topic": "inspection and quality control",
   "new_words": 0,
   "listening": {
     "title": "-",
@@ -24,16 +24,12 @@
     "topics": 0
   },
   "summary": {
-    "streak": 26,
-    "total_sessions": 85,
+    "streak": 27,
+    "total_sessions": 86,
     "average_score": 100.0,
-    "last_session": "2026-12-28T12:04:10.383240"
+    "last_session": "2026-12-29T11:27:41.645311"
   },
   "weekly": [
-    {
-      "date": "2026-12-22",
-      "score": 100
-    },
     {
       "date": "2026-12-23",
       "score": 100
@@ -56,6 +52,10 @@
     },
     {
       "date": "2026-12-28",
+      "score": 100
+    },
+    {
+      "date": "2026-12-29",
       "score": 100
     }
   ]

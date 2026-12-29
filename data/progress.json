@@ -1,7 +1,7 @@
 {
-  "streak": 26,
-  "last_session": "2026-12-28T12:04:10.383240",
-  "total_sessions": 85,
+  "streak": 27,
+  "last_session": "2026-12-29T11:27:41.645311",
+  "total_sessions": 86,
   "sessions": [
     {
       "date": "2026-10-04",
@@ -937,6 +937,17 @@
         "due_reviews": 0
       },
       "timestamp": "2026-12-28T12:04:10.383249"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "daily",
+      "score": 100,
+      "details": {
+        "topic": "inspection and quality control",
+        "new_words": 0,
+        "due_reviews": 0
+      },
+      "timestamp": "2026-12-29T11:27:41.645314"
     }
   ],
   "daily_scores": {
@@ -1024,6 +1035,7 @@
     "2026-12-25": 100,
     "2026-12-26": 100,
     "2026-12-27": 100,
-    "2026-12-28": 100
+    "2026-12-28": 100,
+    "2026-12-29": 100
   }
 }
