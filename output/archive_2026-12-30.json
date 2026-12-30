@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-30",
+  "topic": "heat exchanger design",
+  "new_words": 0,
+  "listening": {
+    "title": "-",
+    "text": "",
+    "questions": [],
+    "audio_file": null
+  },
+  "scenario": {
+    "title": "-",
+    "context_persian": "",
+    "opening_line": "",
+    "key_phrases": [],
+    "vocabulary": []
+  },
+  "due_words": [],
+  "stats": {
+    "total": 0,
+    "mastered": 0,
+    "learning": 0,
+    "new": 0,
+    "topics": 0
+  },
+  "summary": {
+    "streak": 28,
+    "total_sessions": 87,
+    "average_score": 100.0,
+    "last_session": "2026-12-30T11:03:11.589774"
+  },
+  "weekly": [
+    {
+      "date": "2026-12-24",
+      "score": 100
+    },
+    {
+      "date": "2026-12-25",
+      "score": 100
+    },
+    {
+      "date": "2026-12-26",
+      "score": 100
+    },
+    {
+      "date": "2026-12-27",
+      "score": 100
+    },
+    {
+      "date": "2026-12-28",
+      "score": 100
+    },
+    {
+      "date": "2026-12-29",
+      "score": 100
+    },
+    {
+      "date": "2026-12-30",
+      "score": 100
+    }
+  ]
+}
