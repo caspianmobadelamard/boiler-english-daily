@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "topic": "heat exchanger design",
+  "date": "2026-12-31",
+  "topic": "pipe fittings and flanges",
   "new_words": 0,
   "listening": {
     "title": "-",
@@ -24,16 +24,12 @@
     "topics": 0
   },
   "summary": {
-    "streak": 28,
-    "total_sessions": 87,
+    "streak": 29,
+    "total_sessions": 88,
     "average_score": 100.0,
-    "last_session": "2026-12-30T11:03:11.589774"
+    "last_session": "2026-12-31T11:24:01.836409"
   },
   "weekly": [
-    {
-      "date": "2026-12-24",
-      "score": 100
-    },
     {
       "date": "2026-12-25",
       "score": 100
@@ -56,6 +52,10 @@
     },
     {
       "date": "2026-12-30",
+      "score": 100
+    },
+    {
+      "date": "2026-12-31",
       "score": 100
     }
   ]
