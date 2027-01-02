@@ -1,7 +1,7 @@
 {
-  "streak": 30,
-  "last_session": "2027-01-01T11:36:54.899426",
-  "total_sessions": 89,
+  "streak": 31,
+  "last_session": "2027-01-02T10:40:55.812448",
+  "total_sessions": 90,
   "sessions": [
     {
       "date": "2026-10-04",
@@ -981,6 +981,17 @@
         "due_reviews": 0
       },
       "timestamp": "2027-01-01T11:36:54.899431"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "daily",
+      "score": 100,
+      "details": {
+        "topic": "pressure vessel fabrication",
+        "new_words": 0,
+        "due_reviews": 0
+      },
+      "timestamp": "2027-01-02T10:40:55.812456"
     }
   ],
   "daily_scores": {
@@ -1072,6 +1083,7 @@
     "2026-12-29": 100,
     "2026-12-30": 100,
     "2026-12-31": 100,
-    "2027-01-01": 100
+    "2027-01-01": 100,
+    "2027-01-02": 100
   }
 }
